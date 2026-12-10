@@ -38,7 +38,7 @@
     "@nestjs/throttler": "^6.7.1",
     "@react-email/ui": "^6.9.5",
     "ai": "^7.0.97",
-    "axios": "^1.20.0",
+    "axios": "^1.22.0",
     "bcrypt": "^6.0.0",
     "bullmq": "^6.4.0",
     "class-transformer": "^0.5.1",
